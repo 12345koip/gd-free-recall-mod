@@ -53,6 +53,7 @@ class $modify(LevelCell) {
 
         auto* costLabel = static_cast<CCLabelBMFont*>(recallLabelCostContainer->getChildByID("cost-label"));
         if (!costLabel) return;
+
         costLabel->setString("0");
     }
 };
